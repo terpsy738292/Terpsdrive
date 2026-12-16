@@ -28,7 +28,31 @@
   "shopLabel": "🛒 Ouvrir la boutique",
   "buttons": []
  },
- "products": [],
+ "products": [
+  {
+   "id": "pmxpgov1d",
+   "name": "STREET FARMZ - FROZEN 🥶",
+   "cat": "BEDO",
+   "desc": "Frozen street farmz disponible, fort & pétant.",
+   "image": "",
+   "video": "media/1797385109092-868e06c7-c79b-405a-b6c5-39c535c5f160.mov",
+   "tiers": [
+    {
+     "w": "5g",
+     "p": 80
+    },
+    {
+     "w": "10g",
+     "p": 130
+    },
+    {
+     "w": "20g",
+     "p": 220
+    }
+   ],
+   "stock": "in"
+  }
+ ],
  "theme": {
   "accent": "#3b82ff",
   "gold": "#c9a84c",
