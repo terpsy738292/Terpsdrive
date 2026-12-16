@@ -93,6 +93,25 @@
     }
    ],
    "stock": "in"
+  },
+  {
+   "id": "pmxpi43po",
+   "name": "Cali 🇨🇦 - Cookie N’ Cream",
+   "cat": "BEUH",
+   "desc": "Cali canadienne, grosse têtes, fumette relaxante, un délice pour les amateurs de beuh.",
+   "image": "",
+   "video": "media/1797387502040-dddd7a89-0166-43c0-901a-ce88c10a5326.mov",
+   "tiers": [
+    {
+     "w": "10G",
+     "p": 110
+    },
+    {
+     "w": "20G",
+     "p": 200
+    }
+   ],
+   "stock": "in"
   }
  ],
  "theme": {
