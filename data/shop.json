@@ -216,6 +216,7 @@
   "accent": "#3b82ff",
   "gold": "#c9a84c",
   "bg": "#0a0a0f",
+  "bgOn": false,
   "bgImage": "https://i.ibb.co/M5ZGP63s/IMG-8360.png",
   "blur": 12
  }
