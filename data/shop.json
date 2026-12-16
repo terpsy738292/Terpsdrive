@@ -25,7 +25,7 @@
  ],
  "bot": {
   "text": "Bienvenue chez TERP'S DRIVE IDF 👋\n\nConsultez nos services juste en-dessous :",
-  "shopLabel": "🛒 Ouvrir la boutique",
+  "shopLabel": "🛒 Ouvrir la boutique = https://terpsdrive.terpsymelty75.workers.dev",
   "buttons": []
  },
  "products": [
@@ -168,7 +168,7 @@
   "accent": "#3b82ff",
   "gold": "#c9a84c",
   "bg": "#0a0a0f",
-  "bgImage": "media/1797388685748-ebf978c0-f9df-468a-8afc-e65924523613.jpeg",
-  "blur": 15
+  "bgImage": "media/1797389536511-ebf978c0-f9df-468a-8afc-e65924523613.jpeg",
+  "blur": 12
  }
 }
