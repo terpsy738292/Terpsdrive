@@ -163,6 +163,37 @@
     }
    ],
    "stock": "in"
+  },
+  {
+   "id": "pmxqc2dm9",
+   "name": "Olive - Frozen",
+   "cat": "BEDO",
+   "desc": "Olives Frozen, barbe noire, sec pétant.",
+   "image": "",
+   "video": "media/1797437808219-cfd0cded-e351-4ff0-a66a-4ebd541b8630.mov",
+   "tiers": [
+    {
+     "w": "10g",
+     "p": 140
+    },
+    {
+     "w": "20g",
+     "p": 230
+    },
+    {
+     "w": "30g",
+     "p": 330
+    },
+    {
+     "w": "50g",
+     "p": 450
+    },
+    {
+     "w": "100g",
+     "p": 830
+    }
+   ],
+   "stock": "in"
   }
  ],
  "theme": {
