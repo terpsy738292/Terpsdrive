@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0A0A0F">
+<title>TERP'S DRIVE IDF</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bg-img"></div>
+<div id="mp-grid-bg"></div>
+<div class="toast-wrap" id="toasts"></div>
+
+<!-- SPLASH -->
+<div id="splash">
+  <div class="splash-logo" id="splash-logo"><span class="splash-mono">TD</span></div>
+  <p class="splash-name">TERP'S <span>DRIVE</span> IDF</p>
+  <p class="splash-tag" id="splash-tag">Livraison Premium · Île-de-France</p>
+  <div class="splash-bar"><div class="splash-fill"></div></div>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="header-brand" id="brand">
+      <div class="header-logo-box" id="hdr-logo"><span class="mono">TD</span></div>
+      <div>
+        <div class="header-title" id="hdr-title">TERP'S <span>DRIVE</span> IDF</div>
+        <div class="header-sub" id="hdr-sub">Livraison Premium</div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="hdr-btn" id="admin-icon-btn" hidden data-act="openAdmin" title="Dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </div>
+      <div class="hdr-btn" data-act="openAccount" title="Compte">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="marquee-wrap"><div class="marquee-track" id="marquee"></div></div>
+</header>
+
+<!-- STATUS -->
+<div class="status-bar">
+  <div class="status-left">
+    <div class="status-dot" id="status-dot"></div>
+    <span class="status-label">SHOP ·</span>
+    <span class="status-state" id="status-text"></span>
+  </div>
+  <span class="status-hours" id="status-hours"></span>
+</div>
+
+<!-- TABS -->
+<div class="tabs-wrap"><div class="tabs" id="tabs"></div></div>
+
+<!-- SHOP -->
+<div id="shop-grid"></div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-btn active" data-act="home"><div class="nav-indicator"></div>
+    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+    <span class="nav-label">STOCK</span></div>
+  <div class="nav-btn" data-act="openInfos"><div class="nav-indicator"></div>
+    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></span>
+    <span class="nav-label">INFOS</span></div>
+  <div class="nav-btn" data-act="openCart"><div class="nav-indicator"></div>
+    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
+    <span class="nav-label">PANIER</span><span class="nav-badge" id="cart-badge">0</span></div>
+  <div class="nav-btn" data-act="openAccount"><div class="nav-indicator"></div>
+    <span class="nav-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span>
+    <span class="nav-label">COMPTE</span></div>
+</nav>
+
+<!-- FICHE PRODUIT -->
+<div class="modal-overlay" id="product-overlay" data-act="closeProduct"></div>
+<div class="modal-sheet" id="product-sheet">
+  <div class="modal-handle"></div>
+  <div class="modal-body" id="pm-body" style="padding-bottom:calc(env(safe-area-inset-bottom,34px) + 40px)"></div>
+</div>
+
+<!-- PANIER / VALIDATION -->
+<div class="modal-page" id="cart-page">
+  <div class="modal-header">
+    <div class="modal-back" data-act="close" data-page="cart-page">←</div>
+    <h2 class="modal-title">PANIER</h2>
+  </div>
+  <div class="modal-body checkout-page-body">
+    <div id="cart-list"></div>
+    <div id="cart-empty" class="empty-state" hidden><b>Ton panier est vide</b>Ajoute des produits depuis la boutique.</div>
+    <div id="cart-form" hidden>
+      <div class="checkout-tabs" style="padding:0 0 12px;border:0;background:none">
+        <div class="checkout-tab active" data-mode="meetup" data-act="mode"><div class="ct-icon">🤝</div><div class="ct-name">Meet-up</div><div class="ct-time">Sur place</div></div>
+        <div class="checkout-tab" data-mode="delivery" data-act="mode"><div class="ct-icon">🛵</div><div class="ct-name">Livraison</div><div class="ct-time">IDF</div></div>
+        <div class="checkout-tab" data-mode="postal" data-act="mode"><div class="ct-icon">📮</div><div class="ct-name">Postal</div><div class="ct-time">France</div></div>
+      </div>
+      <div class="upsell-bar" id="upsell-bar" hidden>
+        <div class="upsell-bar-label" id="upsell-label"></div>
+        <div class="upsell-progress-track"><div class="upsell-progress-fill" id="upsell-fill" style="width:0%"></div></div>
+      </div>
+      <div id="recap" style="background:var(--bg-card);border:1px solid var(--border);border-radius:13px;padding:13px;margin-bottom:12px"></div>
+      <div class="form-group"><label class="form-label">TON PSEUDO / WHATSAPP</label><input class="form-input" id="f-contact" placeholder="06 .. .. .. .. ou @pseudo"></div>
+      <div class="form-group" id="g-time"><label class="form-label">HEURE DE PASSAGE</label><input class="form-input" id="f-time" placeholder="Ex : 18h30"></div>
+      <div class="form-group" id="g-addr" hidden><label class="form-label" id="l-addr">ADRESSE</label><textarea class="form-input" id="f-addr" rows="3" placeholder="Rue, ville, code postal…"></textarea></div>
+      <div class="form-group"><label class="form-label">NOTE (optionnel)</label><input class="form-input" id="f-note" placeholder="Infos complémentaires"></div>
+      <button class="submit-btn-wa" data-act="submitOrder">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.955 9.955 0 0 0 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+        ENVOYER LA COMMANDE
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- INFOS -->
+<div class="modal-page" id="infos-page">
+  <div class="modal-header">
+    <div class="modal-back" data-act="close" data-page="infos-page">←</div>
+    <h2 class="modal-title">INFOS & CONTACT</h2>
+  </div>
+  <div class="modal-body" style="padding:0 0 24px">
+    <div class="sv-info-hero">
+      <div class="sv-info-hero-title" id="info-title">TERP'S DRIVE IDF</div>
+      <div class="sv-info-hero-sub">Produits frais · Livraison express · IDF & France</div>
+    </div>
+    <div class="sv-info-section">
+      <div class="sv-info-section-head">✅ GARANTIES</div>
+      <div class="sv-info-guar-grid">
+        <div class="sv-info-guar-card"><div class="sv-guar-icon">❄️</div><div class="sv-guar-name">Chaîne du froid</div><div class="sv-guar-desc">Emballage isotherme</div></div>
+        <div class="sv-info-guar-card"><div class="sv-guar-icon">✨</div><div class="sv-guar-name">Qualité</div><div class="sv-guar-desc">Produits sélectionnés</div></div>
+        <div class="sv-info-guar-card"><div class="sv-guar-icon">📦</div><div class="sv-guar-name">Soin</div><div class="sv-guar-desc">Emballage soigné</div></div>
+        <div class="sv-info-guar-card"><div class="sv-guar-icon">⚡</div><div class="sv-guar-name">Réactivité</div><div class="sv-guar-desc">Réponse rapide</div></div>
+      </div>
+    </div>
+    <div class="sv-info-section">
+      <div class="sv-info-section-head">❓ FAQ</div>
+      <div id="faq-list"></div>
+    </div>
+    <div class="sv-info-section">
+      <div class="sv-info-section-head">📲 NOUS CONTACTER</div>
+      <div class="sv-info-contact-grid">
+        <button class="sv-info-contact-btn sv-contact-wa" data-act="contact"><span style="font-size:1.2rem">💬</span><div><div class="sv-contact-btn-name">WhatsApp</div><div class="sv-contact-btn-sub">Commandes & questions</div></div></button>
+        <button class="sv-info-contact-btn sv-contact-tg" data-act="telegram" id="btn-tg" hidden><span style="font-size:1.2rem">✈️</span><div><div class="sv-contact-btn-name">Canal Telegram</div><div class="sv-contact-btn-sub">Annonces</div></div></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- COMPTE -->
+<div class="modal-page" id="account-page">
+  <div class="modal-header">
+    <div class="modal-back" data-act="close" data-page="account-page">←</div>
+    <h2 class="modal-title">MON COMPTE</h2>
+  </div>
+  <div class="modal-body" style="padding:15px">
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:17px;margin-bottom:11px" class="acc-hero">
+      <div class="acc-av" id="acc-av">?</div>
+      <div style="font-weight:800;font-size:1.05rem;color:var(--cream)" id="acc-name">Invité</div>
+      <div class="grade-pill" id="acc-grade" style="margin-top:8px"></div>
+      <div><span class="acc-code" id="acc-code"></span></div>
+    </div>
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:17px;padding:15px;margin-bottom:11px">
+      <div class="modal-section-title" style="padding:0;margin-bottom:9px">📊 MES STATS</div>
+      <div class="stat-row"><span class="stat-label">Commandes envoyées</span><span class="stat-val" id="acc-orders">0</span></div>
+      <div class="stat-row"><span class="stat-label">Prochain palier</span><span class="stat-val" id="acc-next" style="color:var(--accent2)">—</span></div>
+    </div>
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:17px;padding:15px">
+      <div class="modal-section-title" style="padding:0;margin-bottom:9px">📦 MES COMMANDES</div>
+      <div id="acc-history"></div>
+    </div>
+  </div>
+</div>
+
+<!-- DASHBOARD ADMIN -->
+<div class="modal-page" id="admin-page">
+  <div class="admin-back-bar">
+    <div class="admin-back-btn" data-act="close" data-page="admin-page">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" width="13" height="13"><polyline points="15 18 9 12 15 6"/></svg>Retour
+    </div>
+    <span style="font-size:0.76rem;font-weight:800;color:var(--red);letter-spacing:0.06em">⚙️ DASHBOARD</span>
+    <span class="admin-id-badge" id="admin-id-badge">—</span>
+  </div>
+  <div class="admin-tabs">
+    <div class="admin-tab active" data-tab="0" data-act="adminTab">🏪 Boutique</div>
+    <div class="admin-tab" data-tab="1" data-act="adminTab">📦 Produits</div>
+    <div class="admin-tab" data-tab="2" data-act="adminTab">🤖 Bot</div>
+    <div class="admin-tab" data-tab="3" data-act="adminTab">🔑 GitHub</div>
+  </div>
+  <div class="admin-content-wrap">
+    <div class="admin-panel active" id="ap-0">
+      <div class="form-group"><label class="admin-label">NOM</label><input class="admin-input" id="s-name"></div>
+      <div class="form-group"><label class="admin-label">SOUS-TITRE</label><input class="admin-input" id="s-tagline" placeholder="Livraison Premium · IDF"></div>
+      <div class="form-group"><label class="admin-label">WHATSAPP (ex : 33612345678)</label><input class="admin-input" id="s-wa" inputmode="numeric"></div>
+      <div class="form-group"><label class="admin-label">LIEN CANAL TELEGRAM (optionnel)</label><input class="admin-input" id="s-tg" placeholder="https://t.me/…"></div>
+      <div class="form-group"><label class="admin-label">BANDEAU DÉFILANT</label><input class="admin-input" id="s-marquee" placeholder="🚀 Livraison IDF express · 🎁 …"></div>
+      <div class="form-group"><label class="admin-label">HORAIRES (ouverture / fermeture, en heures)</label>
+        <div style="display:flex;gap:8px"><input class="admin-input" id="s-open" inputmode="numeric" placeholder="10"><input class="admin-input" id="s-close" inputmode="numeric" placeholder="2"></div></div>
+      <div class="form-group"><label class="admin-label">LIVRAISON IDF : MINIMUM / FRAIS (€)</label>
+        <div style="display:flex;gap:8px"><input class="admin-input" id="s-dmin" inputmode="numeric" placeholder="80"><input class="admin-input" id="s-dfee" inputmode="numeric" placeholder="8"></div></div>
+      <div class="form-group"><label class="admin-label">FRAIS POSTAL (€)</label><input class="admin-input" id="s-pfee" inputmode="numeric" placeholder="12"></div>
+      <div class="form-group"><label class="admin-label">FAQ (une ligne par question : Question | Réponse)</label><textarea class="admin-input" id="s-faq" rows="6" placeholder="Comment se passe la livraison ? | Meet-up ou livraison IDF."></textarea></div>
+      <div class="form-group"><label class="admin-label">COULEUR PRINCIPALE</label><input class="admin-input" type="color" id="t-accent" value="#3b82ff" style="height:46px;padding:4px"></div>
+      <div class="form-group"><label class="admin-label">COULEUR DORÉE (accents)</label><input class="admin-input" type="color" id="t-gold" value="#c9a84c" style="height:46px;padding:4px"></div>
+      <div class="form-group"><label class="admin-label">COULEUR DE FOND</label><input class="admin-input" type="color" id="t-bg" value="#0a0a0f" style="height:46px;padding:4px"></div>
+      <div class="form-group"><label class="admin-label">FOND D'ÉCRAN (lien ou fichier)</label><input class="admin-input" id="s-bgimg" placeholder="https://…"><input class="admin-input" id="s-bgf" type="file" accept="image/*" style="margin-top:6px"></div>
+      <div class="form-group"><label class="admin-label">FLOU DU FOND (0 à 30)</label><input class="admin-input" id="s-blur" inputmode="numeric" placeholder="12"></div>
+      <div class="form-group"><label class="admin-label">LOGO (lien)</label><input class="admin-input" id="s-logo" placeholder="https://…"><input class="admin-input" id="s-logof" type="file" accept="image/*" style="margin-top:6px"></div>
+      <div class="form-group"><label class="admin-label">IDs TELEGRAM ADMIN (séparés par des virgules)</label><input class="admin-input" id="s-admins"></div>
+      <button class="admin-btn admin-btn-primary" data-act="saveSettings">💾 PUBLIER LA BOUTIQUE</button>
+    </div>
+    <div class="admin-panel" id="ap-1">
+      <div class="adm-card" id="p-form">
+        <div class="admin-label" style="margin-bottom:9px" id="p-title">➕ NOUVEAU PRODUIT</div>
+        <div class="form-group"><label class="admin-label">NOM</label><input class="admin-input" id="p-name"></div>
+        <div class="form-group"><label class="admin-label">CATÉGORIE (ex : LAIT, FROMAGERIE)</label><input class="admin-input" id="p-cat"></div>
+        <div class="form-group"><label class="admin-label">DESCRIPTION</label><textarea class="admin-input" id="p-desc" rows="3"></textarea></div>
+        <div class="form-group"><label class="admin-label">PRIX (une ligne par format : Format = prix)</label><textarea class="admin-input" id="p-tiers" rows="3" placeholder="250g = 9&#10;500g = 17"></textarea></div>
+        <div class="form-group"><label class="admin-label">PHOTO (lien ou fichier)</label><input class="admin-input" id="p-img" placeholder="https://…"><input class="admin-input" id="p-imgf" type="file" accept="image/*" style="margin-top:6px"></div>
+        <div class="form-group"><label class="admin-label">VIDÉO (lien ou fichier, 40 Mo max)</label><input class="admin-input" id="p-vid" placeholder="https://…"><input class="admin-input" id="p-vidf" type="file" accept="video/*" style="margin-top:6px"></div>
+        <div class="form-group"><label class="admin-label">STOCK</label>
+          <select class="admin-input" id="p-stock"><option value="in">✅ Disponible</option><option value="out">⛔ Épuisé</option></select></div>
+        <button class="admin-btn admin-btn-primary" data-act="saveProduct">PUBLIER LE PRODUIT</button>
+        <button class="admin-btn admin-btn-danger" style="margin-top:7px" data-act="resetProduct">ANNULER / VIDER</button>
+      </div>
+      <div class="admin-label" style="margin:14px 0 8px">PRODUITS EN LIGNE</div>
+      <div id="a-list"></div>
+    </div>
+    <div class="admin-panel" id="ap-2">
+      <p class="adm-hint" style="margin-bottom:11px">Message envoyé quand un client tape /start dans le bot.</p>
+      <div class="form-group"><label class="admin-label">MESSAGE DE BIENVENUE</label><textarea class="admin-input" id="b-text" rows="4"></textarea></div>
+      <div class="form-group"><label class="admin-label">BOUTON BOUTIQUE (vide = masqué)</label><input class="admin-input" id="b-shop"></div>
+      <div class="form-group"><label class="admin-label">BOUTONS (une ligne : Texte | lien)</label><textarea class="admin-input" id="b-btns" rows="5" placeholder="Canal Telegram | https://t.me/…"></textarea></div>
+      <button class="admin-btn admin-btn-primary" data-act="saveBot">PUBLIER LE BOT</button>
+      <button class="admin-btn admin-btn-gold" style="margin-top:8px" data-act="diag">🔍 VÉRIFIER CE QUI EST EN LIGNE</button>
+      <div id="diag" class="adm-card" style="margin-top:10px;font-size:0.72rem;line-height:1.5;word-break:break-word"></div>
+    </div>
+    <div class="admin-panel" id="ap-3">
+      <p class="adm-hint" style="margin-bottom:11px">Connexion stockée uniquement dans ce navigateur. Token GitHub : Contents en Read and write, sur ce repo seulement.</p>
+      <div class="form-group"><label class="admin-label">COMPTE GITHUB</label><input class="admin-input" id="g-owner"></div>
+      <div class="form-group"><label class="admin-label">NOM DU REPO</label><input class="admin-input" id="g-repo"></div>
+      <div class="form-group"><label class="admin-label">BRANCHE</label><input class="admin-input" id="g-branch" placeholder="main"></div>
+      <div class="form-group"><label class="admin-label">TOKEN</label><input class="admin-input" id="g-token" type="password"></div>
+      <button class="admin-btn admin-btn-gold" data-act="saveGh">ENREGISTRER LA CONNEXION</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
