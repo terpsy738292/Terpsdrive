@@ -26,7 +26,12 @@
  "bot": {
   "text": "Bienvenue chez TERP'S DRIVE IDF 👋\n\nConsultez nos services juste en-dessous :",
   "shopLabel": "🛒 Ouvrir la boutique",
-  "buttons": []
+  "buttons": [
+   {
+    "label": "🟢WhatsApp",
+    "url": "https://wa.me/33753854269"
+   }
+  ]
  },
  "products": [
   {
