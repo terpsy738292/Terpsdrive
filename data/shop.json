@@ -131,6 +131,37 @@
     }
    ],
    "stock": "in"
+  },
+  {
+   "id": "pmxpia8d2",
+   "name": "Bolivienne - Pure ❄️",
+   "cat": "ZIPETTE",
+   "desc": "Zipette quasi-pure, 0,94%, ni irritante, ni sèche, un régal pour nos amateurs de festivités, disponible en express !",
+   "image": "",
+   "video": "media/1797387777730-1b2ea106-a211-4c17-8c64-9b8ba817262a.mov",
+   "tiers": [
+    {
+     "w": "1G",
+     "p": 50
+    },
+    {
+     "w": "2G",
+     "p": 100
+    },
+    {
+     "w": "3G",
+     "p": 140
+    },
+    {
+     "w": "5G",
+     "p": 230
+    },
+    {
+     "w": "10G",
+     "p": 400
+    }
+   ],
+   "stock": "in"
   }
  ],
  "theme": {
