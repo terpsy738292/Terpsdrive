@@ -51,6 +51,25 @@
     }
    ],
    "stock": "in"
+  },
+  {
+   "id": "pmxphxk76",
+   "name": "FILTRÉ 3X - SUPER LEMON HAZE",
+   "cat": "BEDO",
+   "desc": "Super lemon haze, dry filtré 3x de qualité, fort et disponible en semi.",
+   "image": "",
+   "video": "media/1797387193139-7ed98ea3-d545-4848-a15e-37d93f22b419.mov",
+   "tiers": [
+    {
+     "w": "10G",
+     "p": 90
+    },
+    {
+     "w": "20G",
+     "p": 180
+    }
+   ],
+   "stock": "in"
   }
  ],
  "theme": {
