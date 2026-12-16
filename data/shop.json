@@ -1,5 +1,5 @@
 {
- "name": "TERP'S DRIVE IDF",
+ "name": "Terps Drive",
  "tagline": "Livraison Premium · Île-de-France",
  "whatsapp": "",
  "telegram": "",
@@ -21,7 +21,7 @@
  ],
  "logo": "media/1797384590548-ebf978c0-f9df-468a-8afc-e65924523613.jpeg",
  "adminIds": [
-  "9274648512"
+  "7018013827"
  ],
  "bot": {
   "text": "Bienvenue chez TERP'S DRIVE IDF 👋",
@@ -48,29 +48,6 @@
     {
      "w": "20g",
      "p": 220
-    }
-   ],
-   "stock": "in"
-  },
-  {
-   "id": "pmxpgrqu6",
-   "name": "FILTRÉ 3X MAROCAIN 🇲🇦",
-   "cat": "BEDO",
-   "desc": "Filtre dry Premium, super Lemon Haze, defonce top, disponible en gros.",
-   "image": "",
-   "video": "media/1797385243020-2a7b1937-54cb-49d0-9594-29ade0e29d2c.mov",
-   "tiers": [
-    {
-     "w": "5g",
-     "p": 60
-    },
-    {
-     "w": "10g",
-     "p": 100
-    },
-    {
-     "w": "20g",
-     "p": 180
     }
    ],
    "stock": "in"
