@@ -3,14 +3,23 @@
  "tagline": "Livraison Premium · Île-de-France",
  "whatsapp": "",
  "telegram": "",
- "marquee": "",
+ "marquee": "🚀 Livraison rapide en IDF 🚀",
  "open": 10,
  "close": 2,
- "dmin": 80,
- "dfee": 8,
+ "dmin": 60,
+ "dfee": 10,
  "pfee": 12,
- "faq": [],
- "logo": "media/1797384758112-ebf978c0-f9df-468a-8afc-e65924523613.jpeg",
+ "faq": [
+  {
+   "q": "Comment prendre commande ?",
+   "a": "C’est simple : choisissez vos produits, validez votre panier et soyez redirigé direct sur WhatsApp."
+  },
+  {
+   "q": "C’est rapide ?",
+   "a": "Une fois votre commande passée, tout est express."
+  }
+ ],
+ "logo": "media/1797384590548-ebf978c0-f9df-468a-8afc-e65924523613.jpeg",
  "adminIds": [
   "7018013827"
  ],
