@@ -112,6 +112,25 @@
     }
    ],
    "stock": "in"
+  },
+  {
+   "id": "pmxpi5ymv",
+   "name": "Amnesia Haze - Hollandaise 🚲🍀",
+   "cat": "BEUH",
+   "desc": "Weed hollandaise de qualité, Amnesia Haze premium, disponible en gros et détail, terpènes premium.",
+   "image": "",
+   "video": "media/1797387577634-59a2a729-cc71-434c-a32d-ecf1576b8cc2.mov",
+   "tiers": [
+    {
+     "w": "10G",
+     "p": 100
+    },
+    {
+     "w": "20G",
+     "p": 180
+    }
+   ],
+   "stock": "in"
   }
  ],
  "theme": {
