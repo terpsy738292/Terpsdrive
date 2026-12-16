@@ -70,6 +70,29 @@
     }
    ],
    "stock": "in"
+  },
+  {
+   "id": "pmxphzqkh",
+   "name": "Plasma static - colabo farm 🔥",
+   "cat": "BEDO",
+   "desc": "Plasma de qualité, sec et pétant, du caviar.",
+   "image": "",
+   "video": "media/1797387296211-09594cdc-bfb4-42e0-8a11-a60ec6d7c12d.mov",
+   "tiers": [
+    {
+     "w": "5G",
+     "p": 90
+    },
+    {
+     "w": "10G",
+     "p": 150
+    },
+    {
+     "w": "20G",
+     "p": 240
+    }
+   ],
+   "stock": "in"
   }
  ],
  "theme": {
